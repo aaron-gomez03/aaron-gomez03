@@ -41,8 +41,8 @@ I focus on building reliable full-stack software, robust backend & DevSecOps arc
 
 - 🔐 **Software Supply Chain Security Pipeline (Bachelor's Thesis — In Progress):** Gated DevSecOps ingestion & validation flow (SCA with Trivy/NuGet Audit, binary integrity, Authenticode signature, antimalware/EDR) toward on-premise repositories (BaGetter / Gitea, .NET, SQL Server, IIS).
 - 🌍 **VoluntariOS — Geospatial NGO Search Engine:** Multi-service architecture (5 REST APIs + UTM→WGS84 converter) with ETL pipelines normalizing JSON/XML/CSV datasets assisted by **Google Gemini API**, Supabase (PostgreSQL), and React + OpenLayers SPA.
-- 🧊 **Fridgely — Shared-Flat Management Platform ([Live Demo](https://fridgely-two.vercel.app/)):** Full-stack web app (FastAPI, SQLAlchemy, PostgreSQL, React 19, TypeScript, Tailwind CSS, Vercel + GitHub Actions) for pantry, chores, and expense/receipt splitting.
-- 🗳️ **Votify — Cross-Platform Voting Platform:** Multi-criteria event voting app with Flutter (Dart) cross-platform client and containerized Java / Spring Boot 3 REST backend.
+- 🧊 **MIGA — Shared-Flat Management Platform ([Live Demo](https://fridgely-two.vercel.app/)):** Full-stack web app being presented at the **UPV Project Fair (Feria de Proyectos UPV)** — built with FastAPI, SQLAlchemy, PostgreSQL, React 19, TypeScript, Tailwind CSS, and Vercel + GitHub Actions for pantry, chores, and expense/receipt splitting.
+- 🗳️ **Votify — Cross-Platform Voting Platform (Completed University Project):** Multi-criteria event voting app with Flutter (Dart) cross-platform client and containerized Java / Spring Boot 3 REST backend.
 
 ---
 
